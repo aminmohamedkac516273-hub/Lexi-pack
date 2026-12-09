@@ -1,4 +1,4 @@
-# ⚡ lexi-pack
+#  lexi-pack
 
 > AST-based codebase distillation engine for Large Language Model context optimization.
 
